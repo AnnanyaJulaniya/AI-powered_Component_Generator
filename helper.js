@@ -1,1 +1,1 @@
-export const API_key="AIzaSyC6o5amx_HgiS2X7AoIQtofdHRcXQ5rAZ0"
+export const API_key=import.meta.env.VITE_API_KEY;
